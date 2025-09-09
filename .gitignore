@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# Django specific
+db.sqlite3
+*.log
+media/
+staticfiles/
+
+# Django migrations (if you want to ignore auto-generated migrations)
+# Uncomment the next line if you don’t want to track migrations
+# */migrations/*.py
+# */migrations/*.pyc
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# System files
+.DS_Store
+Thumbs.db
